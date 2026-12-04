@@ -1,0 +1,9 @@
+# SITE_ADDRESS = your domain (e.g. calc.example.com) for automatic HTTPS, or :80 for plain HTTP.
+{$SITE_ADDRESS::80} {
+	root * /srv
+	encode gzip
+	file_server
+	@test path /test/* /Caddyfile /docker-compose.yml /README.md
+	respond @test 404
+	header /sw.js Cache-Control "no-cache"
+}
