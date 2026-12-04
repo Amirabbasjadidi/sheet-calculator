@@ -85,7 +85,7 @@ fun CalculatorScreen(
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
-                title = { Text("محاسبه وزن ورق", fontWeight = FontWeight.Bold) },
+                title = { Text("محاسبه وزن پلاستیک", fontWeight = FontWeight.Bold) },
                 actions = {
                     IconButton(onClick = { thickness = ""; length = ""; width = ""; quantity = "" }) {
                         Icon(Icons.Default.Refresh, contentDescription = "پاک کردن فیلدها")

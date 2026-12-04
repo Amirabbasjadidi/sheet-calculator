@@ -1,9 +1,9 @@
-# SC — Sheet Calculator (محاسبه وزن ورق)
+# SC — Sheet Calculator (محاسبه وزن پلاستیک)
 
 [![Android APK](https://github.com/Amirabbasjadidi/sheet-calculator/actions/workflows/android.yml/badge.svg)](https://github.com/Amirabbasjadidi/sheet-calculator/actions/workflows/android.yml)
 [![Web](https://github.com/Amirabbasjadidi/sheet-calculator/actions/workflows/web.yml/badge.svg)](https://amirabbasjadidi.github.io/sheet-calculator/)
 
-محاسبه وزن ورق و فیلم پلیمری بر اساس **چگالی × ضخامت × طول × عرض**.
+محاسبه وزن پلاستیک (ورق و فیلم پلیمری) بر اساس **چگالی × ضخامت × طول × عرض**.
 
 - **اندروید:** دانلود APK از [Releases](https://github.com/Amirabbasjadidi/sheet-calculator/releases/latest)
 - **وب (PC و آیفون):** https://amirabbasjadidi.github.io/sheet-calculator/
